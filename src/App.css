@@ -1,0 +1,173 @@
+/* App.css - Styling for the React State Checkpoint Application */
+
+/* Main App container */
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Header section */
+.App-header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  padding: 20px;
+}
+
+/* Main title */
+.App-header h1 {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+/* Timer display */
+.timer {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 15px 30px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  backdrop-filter: blur(10px);
+}
+
+.timer p {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.timer strong {
+  color: #ffd700;
+  font-size: 1.3rem;
+}
+
+/* Toggle button */
+.toggle-button {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  margin: 20px 0;
+}
+
+.toggle-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.toggle-button:active {
+  transform: translateY(0);
+}
+
+/* Profile card */
+.profile-card {
+  background: white;
+  color: #333;
+  border-radius: 20px;
+  padding: 40px;
+  margin-top: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  max-width: 500px;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Profile image */
+.profile-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #667eea;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Profile name */
+.profile-card h2 {
+  margin: 15px 0 5px 0;
+  font-size: 2rem;
+  color: #333;
+}
+
+/* Profession */
+.profession {
+  color: #667eea;
+  font-size: 1.3rem;
+  margin: 5px 0 20px 0;
+  font-weight: 500;
+}
+
+/* Biography */
+.bio {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #666;
+  text-align: left;
+  margin: 20px 0;
+}
+
+/* Hidden message */
+.hidden-message {
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.hidden-message p {
+  margin: 0;
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+  .App-header h1 {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .profile-card {
+    padding: 30px 20px;
+    margin: 20px;
+  }
+
+  .toggle-button {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+}
